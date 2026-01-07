@@ -1,0 +1,18 @@
+# OS / IDE
+.DS_Store
+.idea/
+.vscode/
+*.iml
+
+# Java
+**/target/
+**/*.log
+
+# Node
+**/node_modules/
+**/dist/
+
+# Env files
+.env
+.env.*
+!.env.example
